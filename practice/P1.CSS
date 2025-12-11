@@ -1,0 +1,49 @@
+h1,h2,h3{
+    text-align: center;
+    color: blue;
+}
+.tt{
+    
+    
+    display:flexbox;
+    justify-content: center;
+    margin: 0 auto;
+    color: blue;
+    justify-content: space-between;
+
+}
+.box{
+    height: 50px;
+    width: 70px;
+    padding: 2px;
+    margin: 0 auto;
+    border-radius: 50%;
+    color: blue;
+    background-color: aqua;
+    align-content: center;
+    font-style: italic;
+    
+
+}
+body{
+    align-content: center;
+    text-align: center;
+    background-color: skyblue;
+
+}
+.st{
+    display: flex;
+    justify-content: space-between;
+
+}
+body{
+   
+    border: 5px solid rgb(11, 11, 38);
+}
+.ib1{
+    border: 1px solid blue;
+    margin: 2px;
+    padding: 20px;
+}
+
+

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Predictor</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #60636f;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .box {
+            background: #9ddfb2;
+            width: 420px;
+            padding: 30px;
+            border-radius: 1px;
+            text-align: center;
+            margin: 3px;
+            border: 2px solid rgb(23, 23, 21);
+           
+        }
+        h1 {
+            color: #260707;
+            margin-bottom: 20px;
+        }
+        input {
+            width: 70%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #555;
+            font-size: 16px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: rgb(9, 103, 20);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #5a2a2a;
+        }
+        #result {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Exam predictor</h1>
+        <input type="text" id="name" placeholder="Enter Name">
+        <br>
+        <div id="result"></div>
+        <button onclick="predict()">Submit</button>
+    </div>
+
+    <script>
+        function predict() {
+            let name = document.getElementById('name').value.trim();
+            let result = document.getElementById('result');
+
+            if (name === "") {
+                result.innerHTML = "Please enter a name.";
+                return;
+            }
+
+            // Simple static prediction
+            result.innerHTML = `${name} has PASSED the exam with First Class`;
+        }
+    </script>
+</body>
+</html>

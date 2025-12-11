@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Love Calculator</title>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#ffe6ec;
+}
+.box{
+    width:300px;
+    margin:100px auto;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px #ff99aa;
+}
+input{
+    width:90%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ff99aa;
+    border-radius:5px;
+}
+button{
+    padding:10px 20px;
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+#result{
+    margin-top:15px;
+    font-size:20px;
+    color:#ff4d6d;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+    <h2> Love Calculator </h2>
+    <input type="text" id="name1" placeholder="Your Name">
+    <input type="text" id="name2" placeholder="Partner Name">
+    <button onclick="calc()">Check Love %</button>
+    <div id="result"></div>
+</div>
+
+<script>
+function calc(){
+    let n1 = document.getElementById("name1").value.trim();
+    let n2 = document.getElementById("name2").value.trim();
+    if(n1=="" || n2==""){
+        alert("Please enter both names!");
+        return;
+    }
+    let percent = Math.floor(Math.random()*51)+50; // gives 50–100%
+    document.getElementById("result").innerHTML =
+        n1 + " ❤️ " + n2 + " = " + percent + "%";
+}
+</script>
+</body>
+</html>

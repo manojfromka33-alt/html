@@ -1,0 +1,18 @@
+body{
+    background-color: beige;
+    text-align: center;
+    background-image: url("");
+
+}
+button{
+    color:black;
+    background-color: darkgreen;
+}
+::placeholder{
+    background-color: rgb(199, 224, 191);
+    color: black;
+    box-shadow:0px 0px 20px ;
+}
+button,::placeholder{
+    backdrop-filter: blur(90px);
+}

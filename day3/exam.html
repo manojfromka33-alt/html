@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MARKS</title>
+    <link rel="stylesheet" href="exam.css">
+  </head>
+  <body>
+    <div>
+      <h1>EXAM RESULT PREDICTOR</h1>
+      <form action="">
+        <label for="">Name</label>
+        <input type="text" id="name" placeholder="enter your name" />
+      </form>
+      <p id="par"></p>
+      <button onclick="exam()">Submit</button>
+    </div>
+    <script>
+      function exam() {
+        var name = document.getElementById("name").value;
+        var marks = Math.random() * 100;
+        var par = document.getElementById("par");
+
+        par.innerHTML = "The Marks " + name + " is going to score is " + marks;
+      }
+    </script>
+    
+  </body>
+</html>

@@ -1,0 +1,15 @@
+h3{
+    color: maroon;
+}
+.pick{
+    height:100px;
+    width: 100px;
+    border: 2px solid orange;
+    margin: 2px;
+    padding: 5px;
+    border-radius: 100%;
+}
+button{
+    background-color: green;
+}
+ 
